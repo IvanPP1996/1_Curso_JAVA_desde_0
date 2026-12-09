@@ -52,23 +52,23 @@ K --> Kit
 
 1. **Como inicar o crear un programa en VSCode**<br>
     1. Oprimes click en la barra superior del centro y pones ">" y selecciones o escribes "Java: Crear proyecto java o Java: Create Java Project".
-    ![alt text](image.png)
+    ![alt text](imagenes/image.png)
     1. Selecciones la carpeta donde lo vallas a guardar de tu pc.
     1. Por ultimo le pones el nombre que quieres que tenga tu proyecto.
-    ![alt text](image-1.png)
+    ![alt text](imagenes/image-1.png)
     1. Selecciones la carpeta "src --> App.java" hay es donde empezaras a correr tu código.
-    ![alt text](image-2.png)
+    ![alt text](imagenes/image-2.png)
 
 1. **Formas de iniciar el programa**
     - Puede correrse desde la salida oprimiendo el run code.
-    ![alt text](image-3.png)
-    ![alt text](image-5.png)
+    ![alt text](imagenes/image-3.png)
+    ![alt text](imagenes/image-5.png)
     - Puede correse desde la terminal abrinedola y selecciona "Terminal" e ingresa a la carpeta src y le pones el siguiente texto para crear la clase "javac nombreArchivo.java" luego "java nombreArchivo.java" para correr el programa.
-    ![alt text](image-4.png)
+    ![alt text](imagenes/image-4.png)
 
 1. **Compilar o poner la carpeta .class en bin para crear mas archivos .java por separado**
     - Desde la terminal te ubicas en la carpeta principal donde tienes tu proyecto
     y pones el siguiente codigo "javac -d bin src/nombreArchivo.java"
-    ![alt text](image-6.png)
+    ![alt text](imagenes/image-6.png)
     - Ahora pones esta ínea de codigo "java -cp bin NombreArchivo"
-    ![alt text](image-7.png)
+    ![alt text](imagenes/image-7.png)
