@@ -41,7 +41,7 @@ K --> Kit
 1. **Herramientas descargar**
     - IDE (Integrated Development Enviorenment) Entorno de desarrollo:<br>
     Intellij, VSCode, Eclipse, Etc...
-    - JDK Se descarga desde l apágina de oracle en "Java (JDK) for developers" seleccionas el instalador "x64 Installer o x64 MSI Installer".
+    - JDK Se descarga desde la página de oracle en "Java (JDK) for developers" seleccionas el instalador "x64 Installer o x64 MSI Installer".
 
 1. **Extensiones que necesitas instalar si usas VSCode**<br>
     - Language Support for Java(TM) by Red Hat
@@ -59,7 +59,7 @@ K --> Kit
     1. Selecciones la carpeta "src --> App.java" hay es donde empezaras a correr tu código.
     ![alt text](image-2.png)
 
-1. **Formas de iniciar el progrma**
+1. **Formas de iniciar el programa**
     - Puede correrse desde la salida oprimiendo el run code.
     ![alt text](image-3.png)
     ![alt text](image-5.png)
