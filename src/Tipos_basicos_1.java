@@ -1,12 +1,15 @@
 
-// Librería para formato de números
-import java.text.NumberFormat;
-// Librería para arreglos mostrar
-import java.util.Arrays;
-// Librería para usar Locale
-import java.util.Locale;
-// Librería para Scanner solicitar datos
-import java.util.Scanner;
+// // Librería para formato de números
+// import java.text.NumberFormat;
+// // Librería para arreglos mostrar
+// import java.util.Arrays;
+// // Librería para usar Locale
+// import java.util.Locale;
+// // Librería para Scanner solicitar datos
+// import java.util.Scanner;
+// // Librería para usar Point
+// import java.awt.*;
+// import javax.swing.text.Position;
 
 public class Tipos_basicos_1 {
     public static void main(String[] args) {
@@ -204,14 +207,40 @@ public class Tipos_basicos_1 {
 
         // 11) Clase Scanner
 
-        /* Scanner escaner = new Scanner(System.in);
+        /*
+         * Scanner escaner = new Scanner(System.in);
+         * 
+         * String valor = escaner.nextLine();
+         * System.out.println(valor);
+         * 
+         * System.out.print("Ingresa tu edad: ");
+         * byte valorNumeroByte = escaner.nextByte();
+         * System.out.print("Tu edad es: " + valorNumeroByte);
+         */
 
-        String valor = escaner.nextLine();
-        System.out.println(valor);
+        // 12) Referencia vs primitivo
 
-        System.out.print("Ingresa tu edad: ");
-        byte valorNumeroByte = escaner.nextByte();
-        System.out.print("Tu edad es: " + valorNumeroByte); */
+        // Primitivas
+        /* int a = 15;
+        int b = a;
+        b = 33;
+        System.out.println(a);
+
+        String z = "Hola mundo";
+        String x = z;
+        String y = z.toUpperCase();
+        System.out.println(y);
+
+        // Referencia
+        Point punto1 = new Point();
+        Point punto2 = punto1;
+        punto2.x = 15;
+        System.out.println(punto1); */
+
+        // 13) var
+
+        /* var x = 45;
+        var y = "Hola"; */
 
     }
 }
