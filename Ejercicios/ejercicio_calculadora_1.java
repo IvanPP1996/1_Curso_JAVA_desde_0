@@ -1,4 +1,3 @@
-
 // Librería para solicitar datos desde la consola
 import java.util.Scanner;
 
